@@ -1184,3 +1184,7 @@ Die beiden Rollen sollen auch bei späteren Erweiterungen getrennt bleiben:
 - Änderungen an gemeinsamen Verträgen wie Frontmatter, Release oder Filtern müssen in beiden Skills kompatibel umgesetzt und gemeinsam getestet werden.
 
 So bleibt das System einfach verständlich: **ein Skill pflegt und veröffentlicht, ein Skill liest und belegt.**
+
+## Lizenz
+
+Privates Forschungs- und Schulungsprojekt. Die beiden eigenen Skills stehen unter der [MIT-Lizenz](License). Für aufgenommene Quellen gelten die Rechte der jeweiligen Urheber.
